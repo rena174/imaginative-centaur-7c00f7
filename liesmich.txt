@@ -1,0 +1,93 @@
+EINHAND PRESS — modernisierte Website
+==================================================================
+22 Seiten, komplett bebildert. Weißer Hintergrund, Helvetica Neue,
+linksbündiger Kopf, Bannerbild auf der Startseite.
+
+SEITEN
+------
+  index.html                        Start (Bannerbild)
+  aktuell.html                      Aktuell — Übersicht aller Werke
+  buecherliste.html                 Bücherliste — vollständiger Werkkatalog
+                                     (82 Werke, 2001–2026, mit Fotos)
+  kuenstlerbuecher.html             Künstlerbücher (Kategorie-Startseite)
+  malerbuecher.html                 Malerbücher (Katalog + Titelliste 2001–2026)
+  handschriften.html                Handschriften
+  buchobjekte.html                  Buchobjekte
+  mappen.html                       Mappen
+  edition.html                      Edition Einhand (Kataloge, Bestellung)
+  autoren.html                      Autoren — Register, 72 Namen
+  sammlungen-ausstellungen.html     Sammlungen & Ausstellungen
+  kontakt.html                      Kontakt / Über Reinhold Nasshan
+  impressum.html                    Impressum & Datenschutz
+  autokraten.html                   Ausstellung „Autokraten“ — mit Fotos
+  transitzonen.html                 Künstlerbuch „Transitzonen“ — mit Foto
+  bachmann.html                     Künstlerbuch „Böhmen liegt am Meer“ — mit Fotos
+  ausstellungen-rueckschau.html     Zurückliegende Ausstellungen — mit Fotos
+  tsalal-1.html                     „Tsalal oder die neue Sprache ntRumpanCo“ (2007)
+  tsalal-2.html                     „Tsalal 2“ (2023–2025)
+  kafka.html                        Franz Kafka — 13 Künstlerbücher
+  wonderland.html                   „Wonderland Underland Otherland“
+  rilke.html                        Rainer Maria Rilke — „Orpheus. Eurydike. Hermes“
+
+Die Hauptnavigation folgt der ursprünglichen Struktur der Seite:
+Start, Aktuell, Künstlerbücher, Malerbücher, Handschriften,
+Buchobjekte, Mappen, Edition, Autoren, Museen / Bibliotheken,
+Kontakt, Impressum — mit funktionierenden relativen Links statt
+der alten toten file:///-Pfade.
+
+
+ZULETZT EINGEARBEITET (Archiv.zip)
+------------------------------------
+- Alle vormals fehlenden Bilder sind jetzt eingebaut: Zurückliegende
+  Ausstellungen (6 Fotos), Autokraten (2), Transitzonen (1), Böhmen
+  liegt am Meer (5, inkl. Nebelland), das Rilke-Titelbild sowie zwei
+  hochauflösende Übersichtsfotos für Tsalal 1 und Tsalal 2.
+- Aus dem Ordner „Bilder Malerbücher“ wurden alle 71 Fotos verarbeitet
+  (von 29 MB auf 4 MB komprimiert) und den passenden Werken in der
+  Bücherliste zugeordnet — 61 der 82 Katalogeinträge haben jetzt
+  mindestens ein Foto.
+- Aus der Datei „Künstler- und Malerbücher von 2014–2026“ wurde ein
+  deutlich reicherer, 82 Einträge umfassender Werkkatalog übernommen
+  (ausführlichere, korrigierte Beschreibungen). Die Bücherliste-Seite
+  und die Malerbücher-Titelliste basieren jetzt darauf.
+- Alle Bild-Dateinamen mit Umlauten oder Leerzeichen wurden in
+  web-sichere Namen ohne Sonderzeichen umgewandelt.
+- Gesamtgröße aller Bilder jetzt ca. 9 MB (Rohmaterial im Archiv war
+  über 60 MB) — komprimiert fürs Web, ohne sichtbaren Qualitätsverlust.
+
+
+NOCH OFFEN
+------------
+- 21 der 82 Katalogeinträge in der Bücherliste haben noch kein Foto
+  (z. B. „Parole subversiv“, „Alice In Wonderland…“, die Sammelnotiz
+  „Weitere Bücher zu Paul Celan“). Fotos gerne nachreichen — Dateiname
+  plus Werktitel genügt, dann baue ich sie ein.
+- Ein paar Bildzuordnungen in der Bücherliste wurden anhand der
+  Dateinamen vorgenommen, nicht durch Bildkontrolle (z. B. bei den
+  vier Hölderlin-Arbeiten oder den drei „Das Staunen über die
+  Schönheit der Welt“-Varianten). Bitte einmal gegenprüfen, ob jedes
+  Foto beim richtigen Werk gelandet ist — kurze Rückmeldung genügt,
+  falls etwas vertauscht ist.
+
+
+ALLE FRÜHEREN ARBEITSSCHRITTE (zusammengefasst)
+---------------------------------------------------
+- Bis zu 11-fach verschachtelte <blockquote>-Tags und <font>-Tags aus
+  dem Original entfernt, durch echtes semantisches HTML und ein
+  zentrales Stylesheet (css/style.css) ersetzt.
+- Navigation auf funktionierende relative Dateinamen umgestellt.
+- Responsive Layout, Tastaturbedienbarkeit, "prefers-reduced-motion".
+- 34 in den Originaldateien als Base64 eingebettete Fotos (Tsalal,
+  Kafka, Wonderland, Rilke, Edition) extrahiert und komprimiert.
+- Bücherliste, Künstlerbücher, Malerbücher, Handschriften,
+  Buchobjekte, Mappen und Autoren als eigene Seiten aufgebaut.
+- Design auf Wunsch geändert: weißer statt Papierton-Hintergrund,
+  Helvetica Neue statt Serifenschrift, Kopf/Navigation linksbündig,
+  Bannerbild auf der Startseite.
+
+
+LOKAL ANSEHEN
+--------------
+Einfach index.html im Browser öffnen — die Seite braucht keinen
+Server. Für den Live-Betrieb den ganzen Ordner (inkl. css/ und
+images/) auf den Webspace hochladen.
