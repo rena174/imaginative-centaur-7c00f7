@@ -1,60 +1,160 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Einladung – Einhand Press</title>
   <style>
-    body{font-family:Arial,sans-serif;background:#fff;color:#000;margin:0;padding:0}
-    main{max-width:760px;margin:0 auto;padding:48px 24px 64px;text-align:center}
-    h1{font-size:32px;font-weight:400;margin:0 0 8px}
-    h2{font-size:22px;font-weight:400;margin:0 0 32px}
-    .subtitle{font-size:18px;margin-bottom:36px}
-    .image-placeholder{margin:28px auto;width:min(100%,620px);height:300px;border:1px solid #ccc;display:flex;align-items:center;justify-content:center;color:#666}
-    form{max-width:520px;margin:40px auto 0;text-align:left}
-    label{display:block;margin:16px 0 6px}
-    input,textarea,button{box-sizing:border-box;width:100%;font:inherit;padding:11px;border:1px solid #999}
-    textarea{min-height:110px}
-    button{margin-top:20px;background:#000;color:#fff;border:0;cursor:pointer}
-    .back{display:inline-block;margin-top:32px;color:#000}
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #fff;
+      color: #000;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+      font-size: 36px;
+      font-weight: normal;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 20px;
+      font-weight: normal;
+    }
+
+    .intro {
+      margin: 35px 0;
+      font-size: 18px;
+    }
+
+    .image-placeholder {
+      width: 100%;
+      max-width: 600px;
+      height: 300px;
+      margin: 30px auto;
+      border: 1px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+    }
+
+    .rueckmeldung {
+      margin: 35px 0 20px;
+      font-size: 16px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      margin-bottom: 6px;
+    }
+
+    input,
+    textarea,
+    select {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      border: 1px solid #999;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .back {
+      display: block;
+      margin-top: 35px;
+      color: #000;
+      text-decoration: none;
+    }
   </style>
 </head>
+
 <body>
-<main>
-  <h1>Einhand Press</h1>
-  <h2>Reinhold Nasshan</h2>
+  <main>
 
-  <p class="subtitle">Wir laden Sie herzlich zu unserer Ausstellung ein!</p>
+    <h1>Einhand Press</h1>
+    <h2>Reinhold Nasshan</h2>
 
-  <div class="image-placeholder">Hier kann das Ausstellungsbild eingesetzt werden.</div>
+    <div class="intro">
+      Wir laden Sie herzlich zu unserer Ausstellung ein!
+    </div>
 
-  <p>Wir bitten Sie um Rückmeldung.</p>
+    <div class="image-placeholder">
+      Ausstellungsbild
+    </div>
 
-  <form name="einladung-rueckmeldung" method="POST" data-netlify="true">
-    <input type="hidden" name="form-name" value="einladung-rueckmeldung">
-    <label for="vorname">Vorname</label>
-    <input id="vorname" name="vorname" type="text" required>
+    <div class="rueckmeldung">
+      Wir bitten Sie um Rückmeldung.
+    </div>
 
-    <label for="nachname">Nachname</label>
-    <input id="nachname" name="nachname" type="text" required>
+    <form
+      name="einladung-rueckmeldung"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      action="/einladung/danke.html">
 
-    <label for="email">E-Mail</label>
-    <input id="email" name="email" type="email" required>
+      <input type="hidden" name="form-name" value="einladung-rueckmeldung">
 
-    <label for="teilnahme">Teilnahme</label>
-    <select id="teilnahme" name="teilnahme" style="box-sizing:border-box;width:100%;padding:11px;border:1px solid #999;font:inherit" required>
-      <option value="">Bitte auswählen</option>
-      <option value="Ja">Ja, ich nehme teil.</option>
-      <option value="Nein">Nein, ich kann leider nicht teilnehmen.</option>
-    </select>
+      <p style="display:none;">
+        <label>Nicht ausfüllen: <input name="bot-field"></label>
+      </p>
 
-    <label for="nachricht">Nachricht (optional)</label>
-    <textarea id="nachricht" name="nachricht"></textarea>
+      <label for="vorname">Vorname</label>
+      <input type="text" id="vorname" name="vorname" required>
 
-    <button type="submit">Rückmeldung senden</button>
-  </form>
+      <label for="nachname">Nachname</label>
+      <input type="text" id="nachname" name="nachname" required>
 
-  <a class="back" href="../">Zurück zu Einhand Press</a>
-</main>
+      <label for="email">E-Mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="teilnahme">Teilnahme</label>
+      <select id="teilnahme" name="teilnahme" required>
+        <option value="">Bitte auswählen</option>
+        <option value="Ja">Ja, ich nehme teil</option>
+        <option value="Nein">Nein, ich kann leider nicht teilnehmen</option>
+      </select>
+
+      <label for="nachricht">Nachricht (optional)</label>
+      <textarea id="nachricht" name="nachricht"></textarea>
+
+      <button type="submit">Rückmeldung senden</button>
+    </form>
+
+    <a class="back" href="../">← Zur Website</a>
+
+  </main>
 </body>
 </html>
