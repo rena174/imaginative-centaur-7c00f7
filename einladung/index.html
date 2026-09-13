@@ -53,10 +53,55 @@
       font-size: 16px;
     }
 
-    form {
-      max-width: 500px;
-      margin: 0 auto;
-      text-align: left;
+   <form name="einladung-rueckmeldung"
+      method="POST"
+      data-netlify="true"
+      action="/einladung/danke.html">
+
+  <p>
+    <label>
+      Vorname
+      <input type="text" name="vorname" required>
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Nachname
+      <input type="text" name="nachname" required>
+    </label>
+  </p>
+
+  <p>
+    <label>
+      E-Mail
+      <input type="email" name="email" required>
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Teilnahme
+      <select name="teilnahme" required>
+        <option value="">Bitte auswählen</option>
+        <option value="Ja">Ja, ich nehme teil</option>
+        <option value="Nein">Nein, ich kann leider nicht teilnehmen</option>
+      </select>
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Nachricht (optional)
+      <textarea name="nachricht"></textarea>
+    </label>
+  </p>
+
+  <p>
+    <button type="submit">Rückmeldung senden</button>
+  </p>
+
+</form>
     }
 
     label {
