@@ -72,41 +72,40 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Hauptnavigation: Befehlszeile am Seitenende ---------- */
 .cmd-nav {
-  background: #1a1816;
-  color: #e7e4dd;
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
   font-family: 'SF Mono', 'Menlo', 'Consolas', 'Courier New', monospace;
   font-size: 0.82rem;
-  line-height: 1.6;
-  padding: 1rem 1.5rem;
+  line-height: 1.7;
+  padding: 0.8rem 1.5rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.6rem;
+  gap: 0.5rem;
   text-align: left;
-  overflow-x: auto;
-  white-space: nowrap;
 }
 
 .cmd-prompt {
-  color: #8fbf7f;
+  color: var(--press-red);
   flex-shrink: 0;
 }
 
 .cmd-items a {
-  color: #e7e4dd;
+  color: var(--ink);
   text-decoration: none;
 }
 
 .cmd-items a:hover,
 .cmd-items a[aria-current="page"] {
-  color: #ff9a86;
+  color: var(--press-red);
   text-decoration: underline;
 }
 
 .cmd-nav .cmd-sep {
-  color: #6b6862;
-  margin: 0 0.15rem;
+  color: var(--rule);
+  margin: 0 0.2rem;
 }
-
 /* ---------- Banner (Startseite) ---------- */
 .hero-banner {
   width: 100%;
