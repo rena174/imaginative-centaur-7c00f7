@@ -75,20 +75,21 @@ img { max-width: 100%; height: auto; display: block; }
   background: var(--paper);
   color: var(--ink);
   border-bottom: 1px solid var(--rule);
-  font-family: 'SF Mono', 'Menlo', 'Consolas', 'Courier New', monospace;
-  font-size: 0.82rem;
-  line-height: 1.7;
-  padding: 0.8rem 1.5rem;
+  font-family: var(--font-meta);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+  padding: 0.75rem 1.5rem;
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.5rem;
-  text-align: left;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: right;
 }
 
 .cmd-prompt {
-  color: var(--press-red);
-  flex-shrink: 0;
+  display: none;
 }
 
 .cmd-items a {
@@ -104,7 +105,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .cmd-nav .cmd-sep {
   color: var(--rule);
-  margin: 0 0.2rem;
+  margin: 0 0.25rem;
 }
 /* ---------- Banner (Startseite) ---------- */
 .hero-banner {
