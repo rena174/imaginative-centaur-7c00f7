@@ -248,24 +248,24 @@ figcaption {
 .exhibit-list .place { color: var(--ink); }
 .exhibit-list .year { color: var(--ink-soft); font-family: var(--font-meta); font-size: 0.85rem; white-space: nowrap; }
 
-/* ---------- Bücherliste (Aktuell) ---------- */
+/* ---------- Bücherliste (Aktuell — ohne Einrahmung/Kasten) ---------- */
 .works-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
   margin: 2rem 0;
 }
 .work-card {
-  border: 1px solid var(--rule);
-  background: rgba(255,255,255,0.35);
-  padding: 1.4rem 1.2rem;
+  border: none;
+  background: none;
+  padding: 0;
   text-decoration: none;
   color: var(--ink);
-  transition: border-color 0.15s ease, transform 0.15s ease;
+  display: block;
 }
-.work-card:hover {
-  border-color: var(--press-red);
-  transform: translateY(-2px);
+.work-card:hover .work-title {
+  color: var(--press-red);
+  text-decoration: underline;
 }
 .work-card .work-eyebrow {
   font-family: var(--font-meta);
@@ -274,7 +274,7 @@ figcaption {
   text-transform: uppercase;
   color: var(--press-red);
   display: block;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.25rem;
 }
 .work-card .work-title {
   font-family: var(--font-display);
@@ -283,10 +283,10 @@ figcaption {
   display: block;
 }
 .work-card .work-sub {
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   color: var(--ink-soft);
   display: block;
-  margin-top: 0.3rem;
+  margin-top: 0.2rem;
 }
 
 /* ---------- Kontaktblock ---------- */
@@ -385,3 +385,4 @@ figcaption {
   font-size: 2rem;
   line-height: 1;
 }
+
