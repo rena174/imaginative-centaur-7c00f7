@@ -7,53 +7,10 @@
 <meta name="description" content="Künstlerbücher und Malerbücher aus Landau/Pfalz.">
 <link rel="stylesheet" href="css/style.css">
 <style>
-  main
-    <div class="aktuell-spalten">
-
-    <section class="aktuell-spalte">
-      <h2>Bücher</h2>
-      <div class="works-grid">
-        <!-- Hier deine Buch-Einträge einfügen -->
-      </div>
-    </section>
-
-    <section class="aktuell-spalte">
-      <h2>Ausstellung</h2>
-      <div class="works-grid">
-        <!-- Hier deine Ausstellungs-Einträge einfügen -->
-      </div>
-    </section>
-
-    <section class="aktuell-spalte">
-      <h2>Projekte</h2>
-      <div class="works-grid">
-        <a class="work-card" href="datei.html">
-          <span class="work-eyebrow">Rubrik</span>
-          <span class="work-title">Neuer Titel</span>
-        </a>
-      </div>
-    </section>
-
-  </div>
-
-  {
-    max-width: 1120px;
-  }
-  .aktuell-spalten {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2.6rem;
-    margin-top: 2.2rem;
-    align-items: start;
-  }
-  .aktuell-spalte h2 {
-    margin-top: 0;
-  }
-  @media (max-width: 820px) {
-    .aktuell-spalten {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-  }
+  main { max-width: 1120px; }
+  .aktuell-spalten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2rem; }
+  .aktuell-spalte h2 { margin-top: 0; }
+  @media (max-width: 820px) { .aktuell-spalten { grid-template-columns: 1fr; } }
 </style>
+
 </head>
