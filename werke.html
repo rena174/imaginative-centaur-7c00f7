@@ -24,12 +24,6 @@
     color: var(--press-red);
     text-decoration: underline;
   }
-  .buecher-rubriken .sub-link {
-    display: block;
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    margin-top: 0.1rem;
-  }
 </style>
 </head>
 <body>
@@ -37,14 +31,13 @@
   <p class="press-name"><a href="index.html" style="color:inherit;text-decoration:none;">Einhand Press</a></p>
   <p class="press-tagline">Künstlerbücher · Reinhold Nasshan · Landau/Pfalz</p>
 </header>
+
 <nav class="cmd-nav" aria-label="Hauptnavigation">
   <span class="cmd-items">
     <a href="index.html">Aktuell</a> <span class="cmd-sep">*</span>
-    <a href="werke.html">Bücher</a> <span class="cmd-sep">*</span>
+    <a href="werke.html" aria-current="page">Bücher</a> <span class="cmd-sep">*</span>
     <a href="kontakt.html">Kontakt</a>
   </span>
-</nav>
-
 </nav>
 
 <main>
@@ -52,14 +45,7 @@
   <h1>Bücher</h1>
 
   <ul class="buecher-rubriken">
-        <li>
-      <a href="buecherliste.html">
-        Unikatbücher
-           <li><a href="buecherliste.html">Unikatbücher</a></li>
-
-      </a>
-    </li>
-
+    <li><a href="buecherliste.html">Unikatbücher</a></li>
     <li><a href="kuenstlerbuecher.html">Künstlerbücher</a></li>
     <li><a href="malerbuecher.html">Malerbücher</a></li>
     <li><a href="handschriften.html">Handschriften</a></li>
