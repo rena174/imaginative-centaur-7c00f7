@@ -3,13 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Start · Einhand Press</title>
-<meta name="description" content="Einhand Press – Künstlerbücher, Malerbücher und Handschriften von Reinhold Nasshan, Landau/Pfalz, seit 1980.">
-<meta name="keywords" content="Einhand Press, Reinhold Nasshan, Künstlerbücher, Malerbücher, livres d'artistes, artist books, Landau, Buchkunst">
+<title>Aktuell · Einhand Press</title>
+<meta name="description" content="Einhand Press – Künstlerbücher, Malerbücher, Handschriften, Buchobjekte und Mappen von Reinhold Nasshan, Landau/Pfalz, seit 1980.">
+<meta name="keywords" content="Einhand Press, Reinhold Nasshan, Künstlerbücher, Malerbücher, Handschriften, Buchobjekte, Mappen, Werkverzeichnis, Landau, Buchkunst">
 <link rel="stylesheet" href="css/style.css">
 <style>
   .site-header { padding: 1.5rem 1.5rem 1.1rem; }
   main { padding: 2rem 1.5rem 3rem; }
+  /* Entfernt Kasten/Einrahmung bei Aktuell-Einträgen */
+  .aktuell-liste {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+  }
+  .aktuell-eintrag {
+    border: none !important;
+    background: none !important;
+    box-shadow: none !important;
+    padding: 0 0 1.8rem 0;
+  }
+  .aktuell-eintrag a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .aktuell-eintrag a:hover .work-title {
+    text-decoration: underline;
+  }
 </style>
 </head>
 <body>
@@ -20,8 +40,8 @@
 
 <nav class="cmd-nav" aria-label="Hauptnavigation">
   <span class="cmd-items">
-    <a href="aktuell.html">Aktuell</a> <span class="cmd-sep">*</span>
-    <a href="werke.html">Werke</a> <span class="cmd-sep">*</span>
+    <a href="index.html" aria-current="page"><strong>Aktuell</strong></a> <span class="cmd-sep">*</span>
+    <a href="werke.html">Werkverzeichnis</a> <span class="cmd-sep">*</span>
     <a href="autoren.html">Autoren</a> <span class="cmd-sep">*</span>
     <a href="sammlungen-ausstellungen.html">Museen / Bibliotheken</a> <span class="cmd-sep">*</span>
     <a href="kontakt.html">Kontakt</a>
@@ -29,28 +49,36 @@
 </nav>
 
 <main>
-  <p class="lede">Experimentelle Künstlerbücher, Malerbücher und Handschriften in kleinen, limitierten Auflagen – Text, Typografie, Druck und Gestaltung aus einer Hand, seit 1980 in Landau/Pfalz.</p>
+  <p class="lede">Experimentelle Künstlerbücher, Malerbücher, Handschriften, Buchobjekte und Mappen in kleinen, limitierten Auflagen – Text, Typografie, Druck und Gestaltung aus einer Hand, seit 1980 in Landau/Pfalz.</p>
 
-  <div class="works-grid">
-    <a class="work-card" href="autokraten.html">
-      <span class="work-eyebrow">Ausstellung</span>
-      <span class="work-title">Autokraten</span>
-      <span class="work-sub">Kulturnacht Landau, 2025</span>
-    </a>
-    <a class="work-card" href="transitzonen.html">
-      <span class="work-eyebrow">Künstlerbuch</span>
-      <span class="work-title">Transitzonen</span>
-    </a>
-    <a class="work-card" href="bachmann.html">
-      <span class="work-eyebrow">Künstlerbuch</span>
-      <span class="work-title">Böhmen liegt am Meer</span>
-      <span class="work-sub">Hommage an Ingeborg Bachmann</span>
-    </a>
-    <a class="work-card" href="werke.html">
-      <span class="work-eyebrow">2001–2026</span>
-      <span class="work-title">→ vollständige Bücherliste mit allen Werken</span>
-    </a>
-  </div>
+  <ul class="aktuell-liste">
+    <li class="aktuell-eintrag">
+      <a href="autokraten.html">
+        <span class="work-eyebrow">Ausstellung</span>
+        <span class="work-title">Autokraten</span>
+        <span class="work-sub">Kulturnacht Landau, 2025</span>
+      </a>
+    </li>
+    <li class="aktuell-eintrag">
+      <a href="transitzonen.html">
+        <span class="work-eyebrow">Künstlerbuch</span>
+        <span class="work-title">Transitzonen</span>
+      </a>
+    </li>
+    <li class="aktuell-eintrag">
+      <a href="bachmann.html">
+        <span class="work-eyebrow">Künstlerbuch</span>
+        <span class="work-title">Böhmen liegt am Meer</span>
+        <span class="work-sub">Hommage an Ingeborg Bachmann</span>
+      </a>
+    </li>
+    <li class="aktuell-eintrag">
+      <a href="werke.html">
+        <span class="work-eyebrow">2001–2026</span>
+        <span class="work-title">→ vollständiges Werkverzeichnis</span>
+      </a>
+    </li>
+  </ul>
 </main>
 
 <footer class="site-footer">
