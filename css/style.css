@@ -49,25 +49,25 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- Kopfzeile ---------- */
 .site-header {
   border-bottom: 1px solid var(--rule);
-  padding: 2.2rem 1.5rem 1.4rem;
+  padding: 1.6rem 1.5rem 1.1rem;
   text-align: left;
 }
 
 .site-header .press-name {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.9rem, 5vw, 2.6rem);
-  letter-spacing: 0.02em;
+  font-weight: 400;
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
   margin: 0;
 }
 
 .site-header .press-tagline {
   font-family: var(--font-meta);
-  font-size: 0.78rem;
-  letter-spacing: 0.22em;
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--ink-soft);
-  margin: 0.4rem 0 0;
+  margin: 0.3rem 0 0;
 }
 
 /* ---------- Hauptnavigation: Befehlszeile am Seitenende ---------- */
@@ -317,16 +317,18 @@ figcaption {
 
 /* ---------- Fußzeile ---------- */
 .site-footer {
-  border-top: 1px solid var(--rule);
+  border-top: 1px solid #b5afa4;
+  background: var(--paper-deep);
   margin-top: 3rem;
   padding: 2rem 1.5rem 3rem;
   text-align: center;
   font-family: var(--font-meta);
-  font-size: 0.82rem;
-  color: var(--ink-soft);
+  font-size: 0.88rem;
+  color: var(--ink);
 }
-.site-footer a { color: var(--ink-soft); }
+.site-footer a { color: var(--ink); font-weight: 500; }
 .site-footer a:hover { color: var(--press-red); }
+
 .site-footer .back-start {
   display: inline-block;
   margin-top: 0.8rem;
