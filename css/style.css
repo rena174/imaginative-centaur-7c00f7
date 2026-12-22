@@ -48,159 +48,27 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Kopfzeile ---------- */
 .site-header {
+  max-width: 900px;
+  margin: 0 auto;
   border-bottom: 1px solid var(--rule);
   padding: 1.6rem 1.5rem 1.1rem;
   text-align: left;
 }
 
-.site-header .press-name {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.35rem;
-  letter-spacing: 0.03em;
-  margin: 0;
-}
-
-.site-header .press-tagline {
-  font-family: var(--font-meta);
-  font-size: 0.74rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  margin: 0.3rem 0 0;
-}
-
-/* ---------- Hauptnavigation: Befehlszeile am Seitenende ---------- */
 .cmd-nav {
-  background: var(--paper);
-  color: var(--ink);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0.7rem 1.5rem;
   border-bottom: 1px solid var(--rule);
-  font-family: var(--font-meta);
-  font-size: 0.85rem;
-  letter-spacing: 0.04em;
-  line-height: 1.6;
-  padding: 0.75rem 1.5rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 0.35rem;
-  text-align: right;
+  text-align: left;
 }
 
-.cmd-prompt {
-  display: none;
-}
-
-.cmd-items a {
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.cmd-items a:hover,
-.cmd-items a[aria-current="page"] {
-  color: var(--press-red);
-  text-decoration: underline;
-}
-
-.cmd-nav .cmd-sep {
-  color: var(--rule);
-  margin: 0 0.25rem;
-}
-/* ---------- Banner (Startseite) ---------- */
-.hero-banner {
-  width: 100%;
-  height: 160px;
-  overflow: hidden;
-  border-bottom: 1px solid var(--rule);
-  background: var(--paper-deep);
-}
-.hero-banner img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-}
-@media (max-width: 560px) {
-  .hero-banner { height: 110px; }
-}
-
-/* ---------- Inhalt ---------- */
 main {
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem 1.5rem 3rem;
 }
 
-.page-eyebrow {
-  font-family: var(--font-meta);
-  font-size: 0.78rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--press-red);
-  margin: 0 0 0.6rem;
-}
-
-h1 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.45rem;
-  line-height: 1.25;
-  margin: 0 0 1.6rem;
-}
-
-h2 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.15rem;
-  color: var(--ink-soft);
-  margin: 2.4rem 0 1rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--rule);
-}
-
-h3 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.05rem;
-  margin: 1.6rem 0 0.6rem;
-}
-
-
-p { margin: 0 0 1.1rem; }
-
-.lede {
-  font-size: 1.18rem;
-  color: var(--ink-soft);
-}
-
-hr.rule {
-  border: none;
-  border-top: 1px solid var(--rule);
-  margin: 2.6rem 0;
-}
-
-figure { margin: 2rem 0; }
-figure img {
-  border: 1px solid var(--rule);
-  background: #fff;
-  padding: 6px;
-}
-figcaption {
-  font-family: var(--font-meta);
-  font-size: 0.82rem;
-  color: var(--ink-soft);
-  margin-top: 0.6rem;
-  text-align: center;
-}
-
-.figure-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.6rem;
-  margin: 2rem 0;
-}
 
 /* Platzhalter für Bilder, die noch nicht vorliegen (lokale Mac-Pfade) */
 .image-missing {
