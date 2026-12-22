@@ -128,9 +128,9 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Inhalt ---------- */
 main {
-  max-width: var(--max-width);
+  max-width: 900px;
   margin: 0 auto;
-  padding: 3rem 1.5rem 4rem;
+  padding: 2rem 1.5rem 3rem;
 }
 
 .page-eyebrow {
