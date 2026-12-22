@@ -47,17 +47,61 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--press-red); out
 img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Kopfzeile ---------- */
+/* ---------- Kopfzeile ---------- */
 .site-header {
   border-bottom: 1px solid var(--rule);
   padding: 1.6rem 1.5rem 1.1rem;
   text-align: left;
 }
 
+.site-header .press-name {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.55rem;
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+
+.site-header .press-tagline {
+  font-family: var(--font-meta);
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0.3rem 0 0;
+}
+
+/* ---------- Befehlsleiste (rechtsbündig, ohne Rot) ---------- */
 .cmd-nav {
   padding: 0.7rem 1.5rem;
   border-bottom: 1px solid var(--rule);
-  text-align: left;
+  text-align: right;
+  font-family: var(--font-meta);
+  font-size: 0.88rem;
 }
+
+.cmd-nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.cmd-nav a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.cmd-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cmd-sep {
+  color: var(--ink-soft);
+  margin: 0 0.45rem;
+}
+
 
 main {
   max-width: 720px;
