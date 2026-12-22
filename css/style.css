@@ -48,23 +48,19 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Kopfzeile ---------- */
 .site-header {
-  max-width: 900px;
-  margin: 0 auto;
   border-bottom: 1px solid var(--rule);
   padding: 1.6rem 1.5rem 1.1rem;
   text-align: left;
 }
 
 .cmd-nav {
-  max-width: 900px;
-  margin: 0 auto;
   padding: 0.7rem 1.5rem;
   border-bottom: 1px solid var(--rule);
   text-align: left;
 }
 
 main {
-  max-width: 900px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 2rem 1.5rem 3rem;
 }
