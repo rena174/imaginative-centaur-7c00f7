@@ -1,25 +1,29 @@
 /* ============================================================
    EINHAND PRESS — Stylesheet
    Gestaltungsidee: Buchdruck / Letterpress.
-   Warmer Papierton statt Weiß, Buchdruckrot als Akzent,
-   feine Haarlinien wie ein Satzspiegel, Serifenschrift
-   für Titel und Text, gesperrte Grotesk für Meta-Angaben.
+   Papierton statt Weiß, Buchdruckrot als Akzent, feine Haarlinien
+   wie ein Satzspiegel, Navigation wie ein Inhaltsverzeichnis.
    ============================================================ */
 
 :root {
-  --paper: #faf7f0;
-  --paper-deep: #efe9dd;
+  --paper: #ffffff;
+  --paper-deep: #f2f2f2;
   --ink: #232019;
   --ink-soft: #524b3f;
   --press-red: #7c2a24;
   --press-red-deep: #5c1f1b;
-  --rule: #ddd5c6;
-  --rule-footer: #c9c0ae;
+  --rule: #d8d8d8;
   --max-width: 780px;
 
-  --font-display: Georgia, 'Times New Roman', serif;
-  --font-body: Georgia, 'Times New Roman', serif;
+  --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-meta: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Site stays on warm paper regardless of OS theme — book paper doesn't invert */
+  }
 }
 
 * { box-sizing: border-box; }
@@ -42,6 +46,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--press-red); out
 
 img { max-width: 100%; height: auto; display: block; }
 
+/* ---------- Kopfzeile ---------- */
 /* ---------- Kopfzeile ---------- */
 .site-header {
   border-bottom: 1px solid var(--rule);
@@ -97,13 +102,15 @@ img { max-width: 100%; height: auto; display: block; }
   margin: 0 0.45rem;
 }
 
+
 main {
-  max-width: 900px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 2rem 1.5rem 3rem;
 }
 
-/* Platzhalter für Bilder, die noch nicht vorliegen */
+
+/* Platzhalter für Bilder, die noch nicht vorliegen (lokale Mac-Pfade) */
 .image-missing {
   border: 1px dashed var(--rule);
   background: var(--paper-deep);
@@ -172,10 +179,10 @@ main {
 }
 .work-card .work-eyebrow {
   font-family: var(--font-meta);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--press-red-deep);
+  color: var(--press-red);
   display: block;
   margin-bottom: 0.25rem;
 }
@@ -190,18 +197,6 @@ main {
   color: var(--ink-soft);
   display: block;
   margin-top: 0.2rem;
-}
-
-/* ---------- Buchabbildung in der Kachel ---------- */
-.work-thumb {
-  width: 100%;
-  max-height: 220px;
-  object-fit: contain;
-  object-position: left center;
-  margin-bottom: 0.6rem;
-  border: 1px solid var(--rule);
-  background: var(--paper-deep);
-  padding: 4px;
 }
 
 /* ---------- Kontaktblock ---------- */
@@ -232,7 +227,7 @@ main {
 
 /* ---------- Fußzeile ---------- */
 .site-footer {
-  border-top: 1px solid var(--rule-footer);
+  border-top: 1px solid #b5afa4;
   background: var(--paper-deep);
   margin-top: 3rem;
   padding: 2rem 1.5rem 3rem;
