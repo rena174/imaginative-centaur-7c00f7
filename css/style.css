@@ -108,6 +108,20 @@ main {
   margin: 0 auto;
   padding: 2rem 1.5rem 3rem;
 }
+/* ---------- Startseiten-Banner ---------- */
+.start-banner {
+  margin: 0 0 2.2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.start-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
+}
 
 
 /* Platzhalter für Bilder, die noch nicht vorliegen (lokale Mac-Pfade) */
