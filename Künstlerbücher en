@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Künstlerbücher · Einhand Press</title>
+<meta name="description" content="Künstlerbücher von Reinhold Nasshan / Einhand Press — Unikate aus Malerei, Handschrift und Bindekunst.">
+<meta name="keywords" content="Einhand Press, Reinhold Nasshan, Künstlerbücher, Malerbücher, livres d'artistes, artist books, Landau, Buchkunst">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="press-name"><a href="index.html" style="color:inherit;text-decoration:none;">Einhand Press</a></p>
+  <p class="press-tagline">Künstlerbücher · Reinhold Nasshan · Landau/Pfalz</p>
+</header>
+<nav class="cmd-nav" aria-label="Hauptnavigation">
+  <span class="cmd-items">
+    <a href="index.html">Aktuell</a> <span class="cmd-sep">*</span>
+    <a href="werke.html">Bücher</a> <span class="cmd-sep">*</span>
+    <a href="kontakt.html">Kontakt</a>
+  </span>
+</nav>
+
+<main>
+  <p class="page-eyebrow">1986–2026</p>
+  <h1>Künstlerbücher</h1>
+
+  <div class="works-grid" style="grid-template-columns: 1fr;">
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-eisblumenzeit" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Eisblumenzeit.png" alt="Eisblumenzeit" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-eisblumenzeit" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Eisblumenzeit.png" alt="Eisblumenzeit"></a>
+      <span>
+        <span class="work-title" style="display:block;">Eisblumenzeit</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Gedichte und Typographiken von Reinhold Nasshan. Satz, Druck von Hand. 32 Seiten, 25 × 17,5 cm. Blockbuchbindung. Handeingefärbter Einband mit Typographik. Japanische Bindung. Auflage 135 nummerierte und signierte Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-hugoball" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Hugo Ball.png" alt="Hugo Ball" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-hugoball" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Hugo Ball.png" alt="Hugo Ball"></a>
+      <span>
+        <span class="work-title" style="display:block;">Hugo Ball</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Versuch einer Biographie Balls mit Hilfe von Ausschnitten seiner Gedichte. 12 mehrfarbige Typographiken. 14 Doppelseiten. Baumwollpapier. Format 23,5 × 34 cm. Handpressendruck. Handeingefärbter und typographisch gestalteter Einband (Unikat). 25 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-textum" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Textum.png" alt="Textum. Sehtexte. Figurationen" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-textum" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Textum.png" alt="Textum. Sehtexte. Figurationen"></a>
+      <span>
+        <span class="work-title" style="display:block;">Textum. Sehtexte. Figurationen</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. 24 typographische Variationen und Typographiken in den Farben Schwarz und Rot zu „Sehtexten“: Das sind Texte, die nur durch die Mitarbeit des Lesers erschlossen werden können. Handsatz, Handpressendruck auf Baumwollpapier. Blockbuch 24 × 32,5 cm. Einband aus reiner Zellulose, weiß, bedruckt mit einer Typographik in Schwarz und Rot. Auflage: 25 nummerierte und signierte Exemplare. Normalausgabe; (Vorzugsausgabe vergriffen).</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-stadtabc" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Statistik abc.png" alt="Stadt ABC" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-stadtabc" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Statistik abc.png" alt="Stadt ABC"></a>
+      <span>
+        <span class="work-title" style="display:block;">Stadt ABC</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Holzschnitt, grau auf schwarzem Papier, stilisierte Silhouette einer Stadt, Minileporello, 24 Seiten, 4 × 4 cm, Einband blaues Papier. Auflage 45, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-abracadabra" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/abracadabra.png" alt="Abracadabra" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-abracadabra" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/abracadabra.png" alt="Abracadabra"></a>
+      <span>
+        <span class="work-title" style="display:block;">Abracadabra</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. „Pest. Paraphrase einer Lebensweise“ ist der Untertitel des Buches. Holzschnitte und Typographiken von Reinhold Nasshan zu Texten von Camus, Joh. von Müller, Troels-Lund, Defoe und Nietzsche. Die Texte im Handsatz aus der Edelgrotesk schmalfett. Die Holzschnitte und Typographiken in Rot/Dunkellila/Schwarz von Hand gedruckt. Einband rotes Leinen mit experimenteller Typographik in Schwarz. Format 16,5 × 24 cm. Blockbuchbindung. Auflage: 70 nummerierte und signierte Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-sand" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Sand.png" alt="Sand · Nelly Sachs" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-sand" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Sand.png" alt="Sand · Nelly Sachs"></a>
+      <span>
+        <span class="work-title" style="display:block;">Sand · Nelly Sachs</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Gedichte der Nelly Sachs mit sechs handaufgetragenen mehrfarbigen Illustrationen von Reinhold Nasshan. Büttenpapier, Handpressendruck. Handeingefärbter Unikat-Einband. 24 Seiten. Format 17,5 × 24,5 cm. Auflage: 30 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-wort" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Würze.png" alt="Wort oder Umkehr zur freiwilligen Gefangenschaft" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-wort" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Würze.png" alt="Wort oder Umkehr zur freiwilligen Gefangenschaft"></a>
+      <span>
+        <span class="work-title" style="display:block;">Wort oder Umkehr zur freiwilligen Gefangenschaft</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Kurzgeschichte. Text in mehrfarbiger, experimenteller typographischer Gestaltung. Handpressendruck auf Baumwollpapier. Buchgestalt in Form eines auf einer Ecke stehenden Parallelogramms. Aufgeschlagen bildet das Buch ein „W“. Format 19 × 25 × 26 × 19 cm. Auflage: 25.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-tohuwabohu" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Tohuwabohu.png" alt="Tohuwabohu. Genesis des Menschen" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-tohuwabohu" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Tohuwabohu.png" alt="Tohuwabohu. Genesis des Menschen"></a>
+      <span>
+        <span class="work-title" style="display:block;">Tohuwabohu. Genesis des Menschen</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. 28 Seiten mehrfarbiges Canson-Bütten. Format 38 × 50 cm. Mehrfarbiger, handeingefärbter Einband (Unikat). In die farblich abgestimmten Seiten sind geometrische Figuren geschnitten, so dass beim Blättern jeweils eine neue Figur entsteht, die mehrfarbig ist, weil alle Seiten des Buches in dem Ausschnitt erscheinen. Jede Seite ist mit einer experimentellen Typographik versehen. Zur Thematik: Es werden die Erkenntnisse der modernen Atomphysik über die Materie als moderne Schöpfungsgeschichte dargestellt.</span>
+      </span>
+    </div>
+
+      <a href="#bl-lb-extractatu" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/extrakt.png" alt="Ex Tractatu · Ludwig Wittgenstein" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-extractatu" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/extrakt.png" alt="Ex Tractatu · Ludwig Wittgenstein"></a>
+      <span>
+        <span class="work-title" style="display:block;">Ex Tractatu · Ludwig Wittgenstein</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Die Aussage L. Wittgensteins „Der Satz ist das Modell der Wirklichkeit, wie wir sie uns vorstellen“ wird typographisch gestaltet und illustriert. Mehrfarbiger Leporello. 8 doppelseitig bedruckte Seiten. 24 × 9 cm. Mehrfarbiger Papiereinband. Auflage 70, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-wuerfelwurf" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/würfelwurf.png" alt="Würfelwurf · Stéphane Mallarmé" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-wuerfelwurf" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/würfelwurf.png" alt="Würfelwurf · Stéphane Mallarmé"></a>
+      <span>
+        <span class="work-title" style="display:block;">Würfelwurf · Stéphane Mallarmé</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. „Würfelwurf“ ist ein Versuch, Stéphane Mallarmés „Un Coup de Dés“ neu zu interpretieren und einen Würfelwurf auf einer Buchseite darzustellen sowie den Moment der Bewegung selbst, den Übergang zwischen dem Werfen und dem Auftreffen der Würfel, graphisch hervortreten zu lassen. Um das Bild des Wurfes und des Hervorquellens lebendig zu erhalten, sind die Seiten gefaltet, geschnitten, ineinander gesteckt. So ergeben sich mehrperspektivische Leseebenen durch die Buchstruktur.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-uncoupdedes" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Ein Coup von des.png" alt="Un Coup de Dés · Stéphane Mallarmé" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-uncoupdedes" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Ein Coup von des.png" alt="Un Coup de Dés · Stéphane Mallarmé"></a>
+      <span>
+        <span class="work-title" style="display:block;">Un Coup de Dés · Stéphane Mallarmé</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Typographisch vielfarbige Konfigurationen erscheinen durch Drehen und Bewegen figural/plastisch, ergeben eine „Schriftskulptur“, die der Betrachter immer neu arrangieren kann. Faltbuch. Papiereinband (Unikat), 9 × 9 cm. Auflage: 15, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-buchdernatur" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Das Buch der Natur.png" alt="Das Buch der Natur · Galileo Galilei" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-buchdernatur" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Das Buch der Natur.png" alt="Das Buch der Natur · Galileo Galilei"></a>
+      <span>
+        <span class="work-title" style="display:block;">Das Buch der Natur · Galileo Galilei</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Der Text: „Das Buch der Natur ist in mathematischer Sprache verfasst, und die Buchstaben sind Dreiecke, Kreise und andere geometrische Figuren“ wird in den Farben Rot/Schwarz interpretiert. 8 Leporelloseiten. Technik: Mischtechnik, Holz-, Bleibuchstaben, Linol im Hochdruck, vierfacher Druck auf Baumwollpapier. Papiereinband (Unikat) (18 × 24 cm). Auflage: 20 Exemplare, nummeriert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-dialog" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Dialog.png" alt="Dialog" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-dialog" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Dialog.png" alt="Dialog"></a>
+      <span>
+        <span class="work-title" style="display:block;">Dialog</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Kassette mit acht noch unveröffentlichten Gedichten von R. Kunze, G. Vesper, K. Krolow, G. Kunert, R. Nasshan mit teilweise mehrfarbig gedruckten Holzschnitten zu jedem Gedicht. Neun doppelseitige Blätter. Kassette bezogen mit braunem, strukturiertem Rupfenpapier. 49 × 38 cm. Handpressendruck. Auflage: 20, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-kritikdesdunkels" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.03.58.png" alt="Kritik des Dunkels" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-kritikdesdunkels" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.03.58.png" alt="Kritik des Dunkels"></a>
+      <span>
+        <span class="work-title" style="display:block;">Kritik des Dunkels</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. „Kritik af Mørket“, Gedicht von Ivan Malinowski. Übertragung von G. Laschen. Zweisprachig: Dänisch/Deutsch. Typographische Gestaltung, zweifarbig (Grau/Violett) auf schwarzem Tonpapier. Leporello, 4 Seiten. Pappeinband, schwarz, mit zweifarbiger Typographik (Grau/Violett). 29 × 12 cm. Auflage 12, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-grenzlinie" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.18.png" alt="Grenz-Linie" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-grenzlinie" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.18.png" alt="Grenz-Linie"></a>
+      <span>
+        <span class="work-title" style="display:block;">Grenz-Linie</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Interpretation des Begriffes „Linie“ im Bedeutungssinn des Wortes. Typographische Darstellung der Begriffe auf der einen Seite, auf der gegenüberliegenden Seite eine Illustration zu dem Begriff als Holzschnitt. Mehrfarbige Handpressendrucke auf Baumwollpapier pastellbeige. Handeingefärbter Papiereinband. 27 × 20 cm. Fadenbindung. 8 Doppelseiten. Auflage: 20 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-kassette" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.39.png" alt="Kassette" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-kassette" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.39.png" alt="Kassette"></a>
+      <span>
+        <span class="work-title" style="display:block;">Kassette</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Anthologie. Arbeiten von: Beat Brechbühl („8 sommerliche Sponti Senryu“, Gedichte, Typographiken); Theo Hurter („Der Zugsbegleiter. Im Else Lasker-Schüler Express“, 6 mehrfarbige Holzschnitte, 14 S.); Axel Hertenstein („schri kunst schri“, 8 mehrfarbige Linolschnitte); Werner Enke („ORBIS PRINTUS OFFIZIN“, Die Unerklärbarkeit der Welt anhand von Asservaten, 12 S.); Fritz Sauter („black stories“, Gedichte, Typographiken, 8 Blätter); Reinhold Nasshan („Signum Signatum“, Genese eines Textes. Mehrfarbige Typographiken. Leporello im Schuber, 10 S.). Kassette mit rotem Leinen bezogen.</span>
+      </span>
+    </div>
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-weg" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.47.png" alt="Weg" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-weg" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.04.47.png" alt="Weg"></a>
+      <span>
+        <span class="work-title" style="display:block;">Weg</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Gedicht von R. Nasshan illustriert mit 8 mehrfarbigen (Schwarz/Rot/Blau/Violett) Holzschnitten. Widmung „Für Max“. Baumwollpapier. Einband aus weißem Rundsiebbütten, bedruckt mit blauem Holzschnitt (Vorder- und Rückseite), blauer Leinenrücken. Leporello, 12 Seiten. 22,5 × 18 cm. Auflage: 20 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-kriegskalender" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.00.png" alt="Kriegskalender" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-kriegskalender" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.00.png" alt="Kriegskalender"></a>
+      <span>
+        <span class="work-title" style="display:block;">Kriegskalender</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Versuch, Krieg zu konkretisieren als Allgegenwärtigkeit, Permanenz (formal als Kalenderblatt, 12 Monaten mit gleichem Eintrag) als Auswirkung: „KrieGewalTerroRauBombeNoTod“ (Monatseintrag) als Bewußtseinsgegenstand: Das Buch „zerfällt“ beim Öffnen in 12 unorganisierte, aber zusammenhängende Einzelblätter, die durch die Organisation des Lesers zu einem Plakat 50 × 70 cm arrangiert werden können. Einband braunes Rupfenpapier mit Applikation, 15 × 10 cm, leporelloartig. Auflage 5, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-ueberschriften" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.08.png" alt="Überschriften" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-ueberschriften" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.08.png" alt="Überschriften"></a>
+      <span>
+        <span class="work-title" style="display:block;">Überschriften</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Zitate zur Typographie z. B. von H. Zapf, P. Behrens u. a., typographisch umgesetzt von: Reinhold Nasshan, Einhand Press; Wolfgang Herbst, Holzwiesenwegpresse im Wald; Johannes Häfner, ICHverlag; Oskar Bernhard, Rehlensche Handpresse; Peter Zitzmann, schPeZi Presse beim 5. Nürnberger Handpressen Treffen 2001. 8 Leporello-Doppelseiten in den Farben Schwarz/Rot/Gelb (29,5 × 21,5 cm). Pappeinband schwarz in weißem Schutzumschlag mit der Titelaufschrift „Überschriften“. Pappschuber. Von Hand gesetzt. Handpressendruck. Auflage: 50 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-decision" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.22.png" alt="Decision · Shakespeare Hamlet" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-decision" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.22.png" alt="Decision · Shakespeare Hamlet"></a>
+      <span>
+        <span class="work-title" style="display:block;">Decision · Shakespeare Hamlet</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Interpretation, Visualisierung und typographische Gestaltung von: William Shakespeare, Hamlet Act III, Scene I in den Farben Schwarz und Rot auf eierschalfarbenem Baumwollpapier. 23 Seiten. Leporello. 29 × 21 cm. 7 Exemplare, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-lafenetre" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.29.png" alt="La Fenêtre · Rainer Maria Rilke" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-lafenetre" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.29.png" alt="La Fenêtre · Rainer Maria Rilke"></a>
+      <span>
+        <span class="work-title" style="display:block;">La Fenêtre · Rainer Maria Rilke</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Gedicht von Rainer Maria Rilke, Französisch/Deutsch, mit 8 Monotypien (einfarbig schwarz) von Reinhold Nasshan. Rundsiebbütten. Einband schwarzes Leinen mit Monotypie. 49 × 21,5 cm. Japanische Bindung von Silvia Schreiber. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-wertderzeit" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.41.png" alt="Wert der Zeit · Seneca" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-wertderzeit" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.41.png" alt="Wert der Zeit · Seneca"></a>
+      <span>
+        <span class="work-title" style="display:block;">Wert der Zeit · Seneca</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Text „Wert der Zeit“ auf der Rückseite, auf der Vorderseite 4 Typographiken in Schwarz. Papiereinband (weiß) mit Typographik (schwarz), Leporello. 2 Doppelseiten. 27 × 12 cm. Auflage 12, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-palisade" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.48.png" alt="Palisade" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-palisade" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.05.48.png" alt="Palisade"></a>
+      <span>
+        <span class="work-title" style="display:block;">Palisade</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Typographische Gestaltung des Pronomens „Ich“ mit 8 Typographiken. Schwarz/Weiß. Leporello. 29 × 21 cm. 5 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-signumsignatum" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.06.56.png" alt="Signum-Signatum" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-signumsignatum" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.06.56.png" alt="Signum-Signatum"></a>
+      <span>
+        <span class="work-title" style="display:block;">Signum-Signatum</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. In acht mehrfarbigen Typographiken wird die Entstehung eines Textes bis zum Druck dargestellt. Text als Prägedruck. Handsatz, Handpressendruck. Leporello, unterschiedliches Seitenformat, 22 × 18 cm. Papierschuber, gefaltet und geschnitten. Auflage: 20, nummeriert und signiert.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-linecircle" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.05.png" alt="Line & Circle · Kreis und Linie" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-linecircle" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.05.png" alt="Line & Circle · Kreis und Linie"></a>
+      <span>
+        <span class="work-title" style="display:block;">Line &amp; Circle · Kreis und Linie</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Holzschnitte mehrfarbig, Transparentfolien mit Handzeichnungen und Buchstaben aus allen Alphabeten der Welt. Kreis als Metapher der Universalität und Linie als Metapher für Weg/Verbindung/Kommunikation. Einband aus Plexiglas. 30 Seiten. 30 × 22 cm. In roter, leinenbezogener Kassette mit Applikation. Texte, Holzschnitte, Entwurf, Realisation und Druck von Reinhold Nasshan. Bindung und Kassette Silvia Schreiber. Arbeit für The Second International Biennial for the Artist's Book 2006, Bibliotheca Alexandrina.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-lettreocean1" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.43.png" alt="Lettre-Océan · Apollinaire – Cendrars" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-lettreocean1" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.43.png" alt="Lettre-Océan · Apollinaire – Cendrars"></a>
+      <span>
+        <span class="work-title" style="display:block;">Lettre-Océan · Apollinaire – Cendrars</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Mit „Lettre-Océan“ wurde ein bestimmter Typ von standardisiertem Brief bezeichnet, der den Passagieren der „Compagnie Générale Transatlantique“ auf der Linie Le Havre – New York zur Verfügung stand. Die Unterteilung in Wort- bzw. Zeicheneinheiten diente ursprünglich nur zu Abrechnungszwecken. Bei der „Lettre-Océan“ wird die Kontinuität der Schrift durch eine Unterteilung in diskrete Einheiten unterbrochen. Diese Unterteilung greife ich auf und mit neuen typographischen Möglichkeiten führe ich auf der thematischen Ebene in Form von Notationen einen neuen Dialog.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-lettreocean2" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.52.png" alt="Lettre-Océan · Apollinaire – Cendrars (Malerbuch)" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-lettreocean2" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.07.52.png" alt="Lettre-Océan · Apollinaire – Cendrars (Malerbuch)"></a>
+      <span>
+        <span class="work-title" style="display:block;">Lettre-Océan · Apollinaire – Cendrars (Malerbuch)</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Malerbuch zu „Lettre-Océan“. Leporello, Pappeinband mit Applikation. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-aoamerica" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.14.png" alt="A&O America · Gertrude Stein" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-aoamerica" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.14.png" alt="A&O America · Gertrude Stein"></a>
+      <span>
+        <span class="work-title" style="display:block;">A&amp;O America · Gertrude Stein</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">„A&amp;O America“, das Gedicht von Gertrude Stein wird von Reinhold Nasshan typographisch gestaltet und interpretiert. Mehrfarbig. Leporello, Leineneinband 22,5 × 10 cm mit Typographik. 14 S. 5 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-redfaces" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.24.png" alt="Red Faces · Gertrude Stein" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-redfaces" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.24.png" alt="Red Faces · Gertrude Stein"></a>
+      <span>
+        <span class="work-title" style="display:block;">Red Faces · Gertrude Stein</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Typographische Interpretation des Gedichtes von Gertrude Stein. Holzschnitt, rot. Schwarz/gelber Riffelpappeeinband. Leporello. 4 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-machtderbuchstaben" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.44.png" alt="Macht der Buchstaben · Roland Barthes" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-machtderbuchstaben" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.44.png" alt="Macht der Buchstaben · Roland Barthes"></a>
+      <span>
+        <span class="work-title" style="display:block;">Macht der Buchstaben · Roland Barthes</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Typographische Interpretation des Textes: „Darin liegt die Macht des Alphabets: im Wiederfinden einer Art Naturzustand des Buchstabens. Denn der allein stehende Buchstabe ist unschuldig: Die Schuld, die Vergehen beginnen, sobald man Buchstaben aneinanderreiht, um Wörter aus ihnen zu machen.“ aus: Barthes, „Der stumpfe Sinn und der entgegenkommende Sinn“. Leporello. Verschiedenfarbig. Leineneinband mit Typographik. 4 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-being" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.52.png" alt="Being" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-being" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.08.52.png" alt="Being"></a>
+      <span>
+        <span class="work-title" style="display:block;">Being</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Holzschnitte und Text von Reinhold Nasshan. Der Text ist typographisch gestaltet und besteht aus einem Personalpronomen, das das Sein in der Zeit darstellt.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-onemoment" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.14.png" alt="One Moment · Robert Lax" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-onemoment" class="lightbox-overlay" aria-label="Close image"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.14.png" alt="One Moment · Robert Lax"></a>
+      <span>
+        <span class="work-title" style="display:block;">One Moment · Robert Lax</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Das Minimalistische des Gedichtes „one moment“ von Robert Lax wird typographisch umgesetzt. 16 Seiten. Leporello. 4 Exemplare.</span>
+      </span>
+    </div>
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-bepatient" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.25.png" alt="Be Patient · Robert Lax" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-bepatient" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.25.png" alt="Be Patient · Robert Lax"></a>
+      <span>
+        <span class="work-title" style="display:block;">Be Patient · Robert Lax</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Das Gedicht „be patient“ von Robert Lax wird typographisch umgesetzt. 16 Seiten. Leporello. 4 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-blackbart" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.39.png" alt="Po8 – Black Bart" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-blackbart" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.39.png" alt="Po8 – Black Bart"></a>
+      <span>
+        <span class="work-title" style="display:block;">Po8 – Black Bart</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Die Gedichte des Posträubers „Black Bart“ alias Charles E. Bolton, die er nach jedem Raub in der Postkutsche zurückließ, werden von Reinhold Nasshan typographisch gestaltet. Leporello, 14 S., 22,5 × 10 cm. 5 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-kommunikation" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.47.png" alt="Kommunikation" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-kommunikation" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.09.47.png" alt="Kommunikation"></a>
+      <span>
+        <span class="work-title" style="display:block;">Kommunikation</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Typographische Interpretation des Begriffes „Kommunikation“, Handpressendruck, mehrfarbig von Reinhold Nasshan. Rundsiebbütten 80 g, Fadenheftung, Leineneinband schwarz, mit rotem Rücken, 14 S., 42 × 15,5 cm.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-koenigoedipus" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.18.43.png" alt="König Ödipus · Sophokles" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-koenigoedipus" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.18.43.png" alt="König Ödipus · Sophokles"></a>
+      <span>
+        <span class="work-title" style="display:block;">König Ödipus · Sophokles</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. 6 Holzschnitte von Reinhold Nasshan zu den Textauszügen 1186–1222 Chor und 1524–1531 Chor. Text in griechischer und deutscher Sprache. Gedruckt auf Baumwollpapier. 8 Einzelblätter mit Holzschnitt und Text in Griechisch, ungebunden. 70 × 35 cm. Leineneinband schwarz. Bindung: Silvia Schreiber. 4 Exemplare.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-masse" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.11.35.png" alt="Masse · Ortega y Gasset" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-masse" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.11.35.png" alt="Masse · Ortega y Gasset"></a>
+      <span>
+        <span class="work-title" style="display:block;">Masse · Ortega y Gasset</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Aus: Ortega y Gasset „Aufstand der Massen“, Monotypien (7) schwarz von Reinhold Nasshan. Text in Stempeldruck. Schleipen-Papier 170 g, Leporello, Leineneinband schwarz, mit grauem Rücken, 18 S., 35,5 × 24 cm. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-letranger" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.11.53.png" alt="L'Étranger · Charles Baudelaire" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-letranger" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.11.53.png" alt="L'Étranger · Charles Baudelaire"></a>
+      <span>
+        <span class="work-title" style="display:block;">L'Étranger · Charles Baudelaire</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Typographische Umsetzung des Gedichts „L'Étranger“ von Charles Baudelaire mit 10 Monotypien von Reinhold Nasshan. Japanische Bindung. Schleipen-Papier 170 g. Weißer Leineneinband mit Monotypie. 21 × 29 cm. 20 S. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-beckett" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.07.png" alt="What Would I Do Without This World · Samuel Beckett" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-beckett" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.07.png" alt="What Would I Do Without This World · Samuel Beckett"></a>
+      <span>
+        <span class="work-title" style="display:block;">What Would I Do Without This World · Samuel Beckett</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Das Gedicht in Englisch/Französisch/Deutsch. Photographien von Reinhold Nasshan. Leporello. 3 Exemplare. 21 × 29 cm. 20 S. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-orpheus" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.20.png" alt="Orpheus. Eurydike. Hermes · Rainer Maria Rilke" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-orpheus" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.20.png" alt="Orpheus. Eurydike. Hermes · Rainer Maria Rilke"></a>
+      <span>
+        <span class="work-title" style="display:block;">Orpheus. Eurydike. Hermes · Rainer Maria Rilke</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Gedicht von Rainer Maria Rilke mit 8 Monotypien (einfarbig schwarz) von Reinhold Nasshan. Rundsiebbütten, 17 S. Einband: bordeauxrotes Leinen mit schwarzem Rücken. 49 × 21,5 cm. Japanische Bindung von Silvia Schreiber. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+      <a href="#bl-lb-cityinthesea" class="lightbox-thumb" style="width:120px; max-width:120px; flex-shrink:0;"><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.30.png" alt="The City in the Sea · E. A. Poe" style="width:120px; max-width:120px; height:auto; display:block; border:1px solid var(--rule);" loading="lazy"></a><a href="#" id="bl-lb-cityinthesea" class="lightbox-overlay" aria-label="Bild schließen"><span class="lightbox-close">&times;</span><img src="images/Künstlerbücher/Bildschirmfoto 2026-12-28 um 13.12.30.png" alt="The City in the Sea · E. A. Poe"></a>
+      <span>
+        <span class="work-title" style="display:block;">The City in the Sea · E. A. Poe</span>
+        <span class="work-sub" style="display:block; margin-top:0.4rem;">Reinhold Nasshan. Holzschnitte von Reinhold Nasshan zu dem Gedicht „The City in the Sea“ von E. A. Poe. Leporello. Unikat.</span>
+      </span>
+    </div>
+
+    <div class="work-card" style="cursor:default; display:flex; gap:1rem; align-items:flex-start;">
+
+<footer class="site-footer">
+  <p>© 2026 Einhand Press | Reinhold Nasshan, Landau</p>
+  <p><a href="impressum.html">Impressum &amp; Datenschutz</a> · <a href="mailto:einhandpress@web.de">einhandpress@web.de</a></p>
+</footer>
+<nav class="cmd-nav" aria-label="Hauptnavigation">
+  <span class="cmd-prompt">&gt;</span><span class="cmd-items"><a href="index.html">Start</a> <span class="cmd-sep">*</span> <a href="aktuell.html">Aktuell</a> <span class="cmd-sep">*</span> <a href="kuenstlerbuecher.html">Künstlerbücher</a> <span class="cmd-sep">*</span> <a href="malerbuecher.html">Malerbücher</a> <span class="cmd-sep">*</span> <a href="handschriften.html">Handschriften</a> <span class="cmd-sep">*</span> <a href="buchobjekte.html">Buchobjekte</a> <span class="cmd-sep">*</span> <a href="mappen.html">Mappen</a> <span class="cmd-sep">*</span> <a href="edition.html">Edition</a> <span class="cmd-sep">*</span> <a href="autoren.html">Autoren</a> <span class="cmd-sep">*</span> <a href="sammlungen-ausstellungen.html">Museen / Bibliotheken</a> <span class="cmd-sep">*</span> <a href="kontakt.html">Kontakt</a> <span class="cmd-sep">*</span> <a href="impressum.html">Impressum</a></span>
+</nav>
+</body>
+</html>
