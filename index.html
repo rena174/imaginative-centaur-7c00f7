@@ -22,23 +22,10 @@
     object-fit: cover;
     display: block;
   }
-  .aktuell-spalten {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 3rem;
-    margin-top: 1rem;
-    align-items: start;
-  }
-  .aktuell-spalte h2 {
-    margin-top: 0;
-    font-size: 1.1rem;
-    font-weight: 400;
-    color: var(--ink-soft);
-  }
-  .aktuell-spalte .work-title {
-    font-size: 1.06rem;
-    font-weight: 500;
-  }
+  main h2{font-size:1.05rem;font-weight:600;color:inherit;margin:2.2rem 0 .6rem}
+  .akt-list{list-style:none;margin:0;padding:0 0 0 2.4rem;line-height:2}
+  .akt-list a{color:inherit;text-decoration:none}
+  .akt-list a:hover{text-decoration:underline}
   .site-footer {
     background: none;
     border-top: 1px solid var(--rule);
@@ -49,18 +36,14 @@
     color: var(--ink-soft);
     font-weight: 400;
   }
-  @media (max-width: 720px) {
-    .aktuell-spalten {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-  }
 </style>
+<style>.site-header,.cmd-nav,.start-banner,.site-footer{border:none}</style>
+<style>.site-header .press-tagline{font-size:.6rem}</style>
 </head>
 <body>
 <header class="site-header">
   <p class="press-name"><a href="index.html" style="color:inherit;text-decoration:none;">Einhand Press</a></p>
-  <p class="press-tagline">Künstlerbücher · Reinhold Nasshan · Landau/Pfalz</p>
+  <p class="press-tagline">Reinhold Nasshan · Landau/Pfalz</p>
 </header>
 <nav class="cmd-nav" aria-label="Hauptnavigation">
   <span class="cmd-items">
@@ -75,67 +58,31 @@
 
 <main>
   <figure class="start-banner">
-  <img src="images/logo_0.jpg" alt="Einhand Press – Reinhold Nasshan">
-</figure>
+    <img src="images/logo_0.jpg" alt="Einhand Press – Reinhold Nasshan">
+  </figure>
 
+  <h2>Tsalal · Projektreihe seit 2017</h2>
+  <ul class="akt-list">
+    <li><a href="tsalal-3.html">Tsalal 3 · Das weisse Tier · 2026</a></li>
+    <li><a href="tsalal-2.html">Tsalal 2 · 2023–2025</a></li>
+    <li><a href="tsalal-1.html">Tsalal oder die neue Sprache ntRumpanCo · 2017</a></li>
+  </ul>
 
-  <div class="aktuell-spalten">
+  <h2>Bücher</h2>
+  <ul class="akt-list">
+    <li><a href="transitzonen.html">Transitzonen</a></li>
+    <li><a href="lacus-timoris.html">Lacus Timoris</a></li>
+    <li><a href="bachmann.html">Böhmen liegt am Meer · Ingeborg Bachmann</a></li>
+    <li><a href="kafka.html">Franz Kafka · 13 Arbeiten</a></li>
+    <li><a href="wonderland.html">Wonderland Underland Otherland</a></li>
+    <li><a href="rilke.html">Rainer Maria Rilke · Zum 150. Geburtstag</a></li>
+  </ul>
 
-    <section class="aktuell-spalte">
-      <h2>Bücher</h2>
-      <div class="works-grid">
-        <a class="work-card" href="tsalal-3.html">
-          <span class="work-title">Tsalal 3 · Das weisse Tier · 2026</span>
-          <span class="work-sub">Projektreihe TSALAL seit 2017</span>
-        </a>
-        <a class="work-card" href="transitzonen.html">
-          <span class="work-title">Transitzonen</span>
-        </a>
-        <a class="work-card" href="lacus-timoris.html">
-          <span class="work-title">Lacus Timoris</span>
-        </a>
-        <a class="work-card" href="bachmann.html">
-          <span class="work-title">Böhmen liegt am Meer</span>
-          <span class="work-sub">Ingeborg Bachmann</span>
-        </a>
-        <a class="work-card" href="tsalal-1.html">
-          <span class="work-title">Tsalal oder die neue Sprache ntRumpanCo · 2007</span>
-        </a>
-        <a class="work-card" href="tsalal-2.html">
-          <span class="work-title">Tsalal 2 · 2023–2025</span>
-        </a>
-        <a class="work-card" href="kafka.html">
-          <span class="work-title">Franz Kafka</span>
-          <span class="work-sub">13 Arbeiten</span>
-        </a>
-        <a class="work-card" href="wonderland.html">
-          <span class="work-title">Wonderland Underland Otherland</span>
-        </a>
-        <a class="work-card" href="rilke.html">
-          <span class="work-title">Rainer Maria Rilke</span>
-          <span class="work-sub">Zum 150. Geburtstag</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="aktuell-spalte">
-      <h2>Ausstellung</h2>
-      <div class="works-grid">
-        <a class="work-card" href="autokraten-typen.html">
-          <span class="work-title">Autokraten Typen · 2025/26</span>
-          <span class="work-sub">Galerie „Edition Einhand“</span>
-        </a>
-        <a class="work-card" href="autokraten.html">
-          <span class="work-title">Autokraten</span>
-          <span class="work-sub">Straßengalerie</span>
-        </a>
-        <a class="work-card" href="ausstellungen-rueckschau.html">
-          <span class="work-title">Rückschau</span>
-        </a>
-      </div>
-    </section>
-
-  </div>
+  <h2>Ausstellung</h2>
+  <ul class="akt-list">
+    <li><a href="autokraten-typen.html">Autokraten Typen · 2025/26 · Galerie „Edition Einhand“</a></li>
+    <li><a href="autokraten.html">Autokraten · Straßengalerie</a></li>
+  </ul>
 
   <p class="inquiry-note">Bitte fordern Sie bei Interesse weitere Informationen an: einhandpress [at] web [punkt] de</p>
 </main>
